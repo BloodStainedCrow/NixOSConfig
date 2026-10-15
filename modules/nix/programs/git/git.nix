@@ -20,11 +20,12 @@
             user.signingkey = "~/.ssh/id_ed25519.pub";
             # gpg.ssh.allowedSignersFile = "~/.ssh/allowed_signers";
 
-            # FIXME: Make this into a setting somehow
             user = {
               name = config.git.name;
               email = config.git.email;
             };
+
+            rerere.enabled = true;
           };
         };
 
